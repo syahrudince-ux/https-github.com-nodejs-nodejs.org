@@ -36,7 +36,7 @@
     "@orama/orama": "^3.1.18",
     "@radix-ui/react-tabs": "^1.2.1",
     "@radix-ui/react-tooltip": "^1.4.1",
-    "@tailwindcss/postcss": "~4.3.3",
+    "@tailwindcss/postcss": "~4.3.5",
     "@types/node": "catalog:",
     "@types/react": "catalog:",
     "@vcarl/remark-headings": "~0.1.0",
